@@ -1,0 +1,1 @@
+Flag image locations are marked on the portal homepage and app pages. When ready, add an official image (for example assets/cookistan-flag.png) and replace the marked placeholder blocks in index.html and the app page templates with that image. No flag artwork has been fabricated here.
